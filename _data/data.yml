@@ -8,7 +8,7 @@ sidebar:
 
     # Profile information
     name: Angelo Ventriglia
-    tagline: Contains Multitudes
+    tagline: Education Trainer. Contains Multitudes.
     avatar: profile.png  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
     # Sidebar links
@@ -46,7 +46,7 @@ career-profile:
     summary: | 
         Sono un esperto di Editoria Digitale e Comunicazione Integrata che mette al servizio dell'Istruzione e Formazione Professionale (IeFP) e dell’Istruzione Tecnica Superiore (ITS Academy) le skill trasversali e digitali sviluppate presso FrancoAngeli e Netcomm. 
         
-        Per la casa editrice ho sia formato un’utenza variegata alla gestione e pubblicazione di contenuti scientifici Open Access, sia coordinato ogni azione di comunicazione relativa alla collana di libri Professioni Digitali – di cui ho ideato il concept di guide orientative ai lavori del futuro. 
+        Per la casa editrice ho sia formato un’utenza variegata alla gestione e pubblicazione di contenuti scientifici Open Access, sia coordinato ogni azione di comunicazione relativa alla collana di libri Professioni Digitali – di cui ho ideato il concept di guide orientative ai lavori del futuro.
         Per Netcomm ho gestito l’Academy e i percorsi formativi, i progetti di ricerca, le attività di comunicazione e sviluppo associativo.
         Oggi da freelance offro competenze di Ascolto Attivo, Scrittura, Strategia, Esecuzione, per creare esperienze di apprendimento con risultati misurabili che coniughino Design Thinking e Product Management – imparando a mia volta dalle Persone e dalle loro Storie. 
         
@@ -74,22 +74,16 @@ skills:
     title: Competenze
 
     toolset:
-      - name: Digital Media
-        level: 95%
+      - name: Comunicazione
+        level: 90%
 
-      - name: Media Relations
-        level: 95%
+      - name: Scrittura
+        level: 90%
 
-      - name: Publishing
-        level: 95%
+      - name: Learning Design
+        level: 80%
 
-      - name: Corporate Communication
-        level: 95%
-
-      - name: Project Management
-        level: 85%
-
-      - name: HTML+CSS
+      - name: Product Management
         level: 80%
 
 footer: >
